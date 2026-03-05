@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simple repeating grass blades for bottom of page -->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200 120" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#4CAF50"/>
+      <stop offset="100%" stop-color="#2e7d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="120" fill="transparent"/>
+
+  <!-- row of stylized grass blades -->
+  <g fill="url(#g)">
+    <path d="M0 120 L6 70 L12 120 Z"/>
+    <path d="M12 120 L18 68 L24 120 Z"/>
+    <path d="M24 120 L30 72 L36 120 Z"/>
+    <path d="M36 120 L42 66 L48 120 Z"/>
+    <path d="M48 120 L54 74 L60 120 Z"/>
+    <path d="M60 120 L66 68 L72 120 Z"/>
+    <path d="M72 120 L78 70 L84 120 Z"/>
+    <path d="M84 120 L90 66 L96 120 Z"/>
+    <path d="M96 120 L102 72 L108 120 Z"/>
+    <path d="M108 120 L114 68 L120 120 Z"/>
+    <path d="M120 120 L126 74 L132 120 Z"/>
+    <path d="M132 120 L138 70 L144 120 Z"/>
+    <path d="M144 120 L150 66 L156 120 Z"/>
+    <path d="M156 120 L162 72 L168 120 Z"/>
+    <path d="M168 120 L174 68 L180 120 Z"/>
+    <path d="M180 120 L186 74 L192 120 Z"/>
+    <path d="M192 120 L198 70 L200 120 Z"/>
+  </g>
+</svg>

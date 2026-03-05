@@ -1,0 +1,32 @@
+/* Public stylesheet — plantilla base con cielo, césped y vaquitas */
+:root{
+  --text:#0b2b17;
+  --muted:#ffffffcc;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body {
+    margin: 0;
+    font-family: Inter, Arial, Helvetica, sans-serif;
+    /* Layer order (top -> bottom): cows tiles, grass strip at bottom, sky/grass gradient */
+    background-image: url('../images/cows.svg'), url('../images/grass.svg'), linear-gradient(to bottom, #87CEEB 0%, #87CEEB 65%, #4CAF50 65%, #357a38 100%);
+    background-repeat: repeat, repeat-x, no-repeat;
+    background-size: 160px 160px, auto 160px, 100% 100%;
+    background-position: 0 0, 0 100%, 0 0;
+    color: var(--text);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+header{padding:36px 12px;text-align:center;background:linear-gradient(rgba(255,255,255,0.75), rgba(255,255,255,0.5));backdrop-filter: blur(2px)}
+header h1{margin:0;font-size:36px;letter-spacing:1px}
+
+.container{width:90%;max-width:960px;margin:24px auto;flex:1}
+.lead{background:rgba(255,255,255,0.8);padding:18px;border-radius:8px}
+
+.footer{padding:12px;text-align:center;background:rgba(255,255,255,0.7)}
+
+a{color:#0b6cff}
+
